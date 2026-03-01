@@ -109,10 +109,6 @@ const portfolioData = {
       impact: "Enabled <10ms p95 online inference features while preserving training-serving consistency and improving freshness/drift visibility.",
       tags: ["ML Infra", "Distributed Systems", "Kubernetes", "Kafka"],
       productionSignals: ["Point-in-time correctness", "Training-serving skew prevention", "Idempotent replay", "Feature drift monitoring"],
-      links: {
-        github: "https://github.com/paramsh10/smartshop",
-        demo: "https://example.com/smartshop",
-      },
     },
     {
       name: "Distributed KVStore (Raft)",
@@ -122,10 +118,6 @@ const portfolioData = {
       impact: "Achieved >99.9% correctness with sub-second failover, ~70% disk-state reduction, and ~60% faster crash recovery.",
       tags: ["Distributed Systems", "Raft", "Reliability", "Databases"],
       productionSignals: ["Linearizable requests", "Sub-second leader failover", "Snapshot + compaction strategy", "Fault-injection tested"],
-      links: {
-        github: "https://github.com/paramsh10/distributed-kvstore-raft",
-        demo: "https://example.com/distributed-kvstore-raft",
-      },
     },
     {
       name: "Minibase Vector DB: LSH-Forest Search Engine",
@@ -135,10 +127,6 @@ const portfolioData = {
       impact: "Improved vector retrieval efficiency for large datasets with custom index structures and optimized query execution.",
       tags: ["Databases", "Vector Search", "Java", "Distributed Systems"],
       productionSignals: ["Top-k + n-NN support", "Index-aware query planning", "High-dimensional retrieval tuning", "Large-dataset optimization"],
-      links: {
-        github: "https://github.com/paramsh10/minibase-vector-db",
-        demo: "https://example.com/minibase-vector-db",
-      },
     },
     {
       name: "EvalTrace AI: LLM Evaluation & Inference Platform",
@@ -150,10 +138,6 @@ const portfolioData = {
         "Improved release confidence for model/prompt changes by adding automated offline eval gates and production dashboards for latency, token cost, and failure-rate monitoring.",
       tags: ["ML Infra", "Reliability", "Observability", "Distributed Systems"],
       productionSignals: ["Offline + online eval workflow", "Trace-linked quality monitoring", "Prompt/model version lineage", "SLO-aligned inference dashboards"],
-      links: {
-        github: "https://github.com/paramsh10/llm-eval-observability-platform",
-        demo: "https://example.com/llm-eval-observability-platform",
-      },
     },
   ],
   skills: {
@@ -176,7 +160,7 @@ const portfolioData = {
   },
   links: {
     email: "mailto:paramsh10@gmail.com",
-    github: "https://github.com/paramsh10",
+    github: "https://github.com/params10",
     linkedin: "https://www.linkedin.com/in/paramsh10",
     phone: "tel:+16022142142",
     resume: "/Param_Shah_Resume_SDE.pdf",
@@ -376,14 +360,6 @@ function Projects({ projects }) {
                   <li key={signal}>{signal}</li>
                 ))}
               </ul>
-            </div>
-            <div className="link-row">
-              <a href={project.links.github} target="_blank" rel="noreferrer">
-                GitHub
-              </a>
-              <a href={project.links.demo} target="_blank" rel="noreferrer">
-                Demo
-              </a>
             </div>
           </article>
         ))}
