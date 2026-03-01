@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="70" viewBox="0 0 320 70" role="img" aria-labelledby="title desc">
+  <title id="title">Diebold Nixdorf Logo Style</title>
+  <desc id="desc">Text mark for Diebold Nixdorf</desc>
+  <rect width="320" height="70" rx="10" fill="#ffffff"/>
+  <text x="16" y="40" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#1f4f8b">diebold</text>
+  <text x="126" y="40" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#6e7d90">nixdorf</text>
+  <circle cx="295" cy="36" r="6" fill="#1f4f8b"/>
+</svg>
